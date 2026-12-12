@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase - Online Shopping</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <i class="fas fa-shopping-bag"></i> ShopEase
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="#products">Products</a>
+        <a href="#categories">Categories</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="searchBtn"><i class="fas fa-search"></i></button>
+        <a href="cart.html" class="icon-btn cart-btn">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count" id="cartCount">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1>Discover Amazing Products</h1>
+        <p>Shop the latest trends at unbeatable prices. Free shipping on orders over ₹499.</p>
+        <a href="#products" class="btn btn-primary">Shop Now <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="hero-image">
+        <i class="fas fa-shopping-bag"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEARCH BAR -->
+  <section class="search-section" id="searchSection" style="display:none;">
+    <div class="container">
+      <input type="text" id="searchInput" placeholder="Search products..." class="search-input">
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="categories container" id="categories">
+    <h2 class="section-title">Shop by Category</h2>
+    <div class="category-grid">
+      <div class="category-card" data-category="electronics">
+        <i class="fas fa-laptop"></i>
+        <h3>Electronics</h3>
+      </div>
+      <div class="category-card" data-category="fashion">
+        <i class="fas fa-tshirt"></i>
+        <h3>Fashion</h3>
+      </div>
+      <div class="category-card" data-category="books">
+        <i class="fas fa-book"></i>
+        <h3>Books</h3>
+      </div>
+      <div class="category-card" data-category="home">
+        <i class="fas fa-home"></i>
+        <h3>Home & Living</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products container" id="products">
+    <h2 class="section-title">Featured Products</h2>
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="electronics">Electronics</button>
+      <button class="filter-btn" data-filter="fashion">Fashion</button>
+      <button class="filter-btn" data-filter="books">Books</button>
+      <button class="filter-btn" data-filter="home">Home</button>
+    </div>
+    <div class="product-grid" id="productGrid">
+      <!-- Products injected by JS -->
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 ShopEase. Built by Rohit Kumar.</p>
+      <div class="social-links">
+        <a href="https://github.com/YOUR-GITHUB" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/in/YOUR-LINKEDIN" target="_blank"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast">Product added to cart!</div>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

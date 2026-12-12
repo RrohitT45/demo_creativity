@@ -1,0 +1,561 @@
+/* ============================================
+   RESPONSIVE.CSS — ShopEase
+   Breakpoints:
+   - 4K / Large Desktop : 1920px+
+   - Desktop            : 1200px – 1919px
+   - Laptop             : 992px – 1199px
+   - Tablet Landscape   : 768px – 991px
+   - Tablet Portrait    : 600px – 767px
+   - Large Phone        : 480px – 599px
+   - Small Phone        : 360px – 479px
+   - Tiny Phone         : 320px – 359px
+   ============================================ */
+
+/* ============================================
+   1) LARGE DESKTOP (1600px+)
+   ============================================ */
+@media (min-width: 1600px) {
+  .container {
+    max-width: 1400px;
+  }
+
+  .hero-text h1 { font-size: 3.5rem; }
+  .hero-text p  { font-size: 1.3rem; }
+
+  .product-grid {
+    grid-template-columns: repeat(5, 1fr);
+    gap: 28px;
+  }
+
+  .product-img { height: 240px; }
+
+  .section-title { font-size: 2.3rem; }
+
+  .cart-summary .summary-card { width: 380px; }
+}
+
+/* ============================================
+   2) LAPTOP / SMALL DESKTOP (992px – 1199px)
+   ============================================ */
+@media (max-width: 1199px) {
+  .container { padding: 0 24px; }
+
+  .hero-text h1 { font-size: 2.4rem; }
+  .hero-image i { font-size: 10rem; }
+
+  .product-grid {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+  }
+
+  .product-detail {
+    grid-template-columns: 1fr 1fr;
+    padding: 30px;
+    gap: 30px;
+  }
+
+  .detail-info h1 { font-size: 1.8rem; }
+}
+
+/* ============================================
+   3) TABLET LANDSCAPE (768px – 991px)
+   ============================================ */
+@media (max-width: 991px) {
+  .container { padding: 0 20px; }
+
+  /* NAVBAR */
+  .nav-container { padding: 14px 20px; }
+  .nav-links a { margin: 0 8px; font-size: 0.95rem; }
+
+  /* HERO */
+  .hero { padding: 60px 0; }
+  .hero-text h1 { font-size: 2rem; }
+  .hero-text p  { font-size: 1rem; }
+  .hero-image i { font-size: 8rem; }
+  .hero-content { gap: 24px; }
+
+  /* SECTIONS */
+  .section-title { font-size: 1.7rem; margin: 40px 0 24px; }
+
+  /* CATEGORIES */
+  .category-grid {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 16px;
+  }
+  .category-card { padding: 24px 16px; }
+  .category-card i { font-size: 2rem; }
+
+  /* PRODUCTS */
+  .product-grid {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 18px;
+  }
+  .product-img { height: 180px; }
+
+  /* PRODUCT DETAIL */
+  .product-detail {
+    grid-template-columns: 1fr 1fr;
+    padding: 24px;
+    gap: 24px;
+  }
+  .detail-info h1 { font-size: 1.5rem; }
+  .detail-price   { font-size: 1.6rem; }
+
+  /* CART */
+  .cart-item {
+    grid-template-columns: 70px 1fr auto auto auto;
+    gap: 12px;
+  }
+  .cart-item img { width: 70px; height: 70px; }
+  .cart-summary .summary-card { width: 300px; }
+}
+
+/* ============================================
+   4) TABLET PORTRAIT (600px – 767px)
+   ============================================ */
+@media (max-width: 767px) {
+  .container { padding: 0 16px; }
+
+  /* NAVBAR */
+  .nav-container {
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px 16px;
+  }
+
+  .nav-links {
+    display: none;                /* hide nav links on small screens */
+    width: 100%;
+    order: 3;
+    border-top: 1px solid var(--light);
+    padding-top: 10px;
+  }
+
+  .nav-links.show {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .nav-links a {
+    padding: 8px 0;
+    margin: 0;
+    border-bottom: 1px solid var(--light);
+  }
+
+  .nav-links a:last-child { border-bottom: none; }
+
+  .logo { font-size: 1.3rem; }
+
+  /* HERO */
+  .hero { padding: 40px 0; }
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+  .hero-text h1 { font-size: 1.8rem; }
+  .hero-text p  { font-size: 0.95rem; }
+  .hero-image i { font-size: 5rem; }
+
+  /* SECTIONS */
+  .section-title {
+    font-size: 1.4rem;
+    margin: 32px 0 20px;
+  }
+
+  /* CATEGORIES */
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  .category-card { padding: 20px 12px; }
+  .category-card i { font-size: 1.8rem; margin-bottom: 8px; }
+  .category-card h3 { font-size: 0.95rem; }
+
+  /* FILTERS */
+  .filter-bar { gap: 8px; }
+  .filter-btn { padding: 6px 14px; font-size: 0.85rem; }
+
+  /* PRODUCTS */
+  .product-grid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 14px;
+    margin-bottom: 40px;
+  }
+  .product-img { height: 150px; }
+  .product-info { padding: 12px; }
+  .product-name { font-size: 0.9rem; min-height: 40px; }
+  .product-price { font-size: 1.1rem; }
+  .product-actions { flex-direction: column; gap: 6px; }
+  .product-actions .btn { font-size: 0.8rem; padding: 8px 10px; justify-content: center; }
+
+  /* PRODUCT DETAIL */
+  .product-page { padding: 24px 0; }
+  .product-detail {
+    grid-template-columns: 1fr;
+    padding: 20px;
+    gap: 20px;
+  }
+  .detail-info h1 { font-size: 1.4rem; }
+  .detail-price   { font-size: 1.5rem; }
+  .detail-desc    { font-size: 0.95rem; }
+  .detail-actions { flex-direction: column; }
+  .detail-actions .btn { width: 100%; justify-content: center; }
+
+  /* CART */
+  .cart-page { padding: 24px 0; }
+  .cart-items { padding: 16px; }
+
+  .cart-item {
+    grid-template-columns: 60px 1fr auto;
+    grid-template-areas:
+      "img info remove"
+      "img qty  total";
+    gap: 10px;
+    padding: 14px 0;
+  }
+
+  .cart-item img { grid-area: img; width: 60px; height: 60px; }
+  .cart-item-info { grid-area: info; }
+  .cart-item-info h3 { font-size: 0.9rem; }
+  .cart-item-info p { font-size: 0.85rem; }
+  .qty-controls { grid-area: qty; justify-self: start; }
+  .item-total { grid-area: total; justify-self: end; font-size: 0.9rem; }
+  .remove-btn { grid-area: remove; justify-self: end; align-self: start; padding: 4px; }
+
+  .cart-summary { justify-content: center; }
+  .summary-card { width: 100%; max-width: 400px; padding: 20px; }
+
+  /* FOOTER */
+  .footer { padding: 24px 0; margin-top: 40px; }
+  .footer p { font-size: 0.9rem; }
+
+  /* TOAST */
+  .toast {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    padding: 12px 18px;
+    font-size: 0.9rem;
+    text-align: center;
+  }
+}
+
+/* ============================================
+   5) LARGE PHONE (480px – 599px)
+   ============================================ */
+@media (max-width: 599px) {
+  .container { padding: 0 14px; }
+
+  /* HERO */
+  .hero { padding: 32px 0; }
+  .hero-text h1 { font-size: 1.6rem; }
+  .hero-text p  { font-size: 0.9rem; }
+  .hero-image i { font-size: 4rem; }
+  .hero-text .btn { padding: 10px 20px; font-size: 0.9rem; }
+
+  /* SECTIONS */
+  .section-title { font-size: 1.3rem; }
+
+  /* PRODUCTS */
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  .product-img { height: 140px; }
+  .product-name { font-size: 0.85rem; }
+  .product-rating { font-size: 0.75rem; }
+  .product-price { font-size: 1rem; }
+
+  /* SEARCH */
+  .search-input { padding: 12px 16px; font-size: 0.95rem; }
+
+  /* CART */
+  .cart-item {
+    grid-template-columns: 55px 1fr auto;
+  }
+  .cart-item img { width: 55px; height: 55px; }
+
+  /* SUMMARY */
+  .summary-card h3 { font-size: 1.1rem; }
+  .summary-row { font-size: 0.9rem; }
+  .summary-row.total { font-size: 1.05rem; }
+}
+
+/* ============================================
+   6) SMALL PHONE (360px – 479px)
+   ============================================ */
+@media (max-width: 479px) {
+  .container { padding: 0 12px; }
+
+  /* NAVBAR */
+  .nav-container { padding: 10px 12px; }
+  .logo { font-size: 1.15rem; }
+  .icon-btn { font-size: 1rem; padding: 6px; }
+  .cart-count { width: 16px; height: 16px; font-size: 0.65rem; }
+
+  /* HERO */
+  .hero-text h1 { font-size: 1.4rem; }
+  .hero-text p  { font-size: 0.85rem; }
+  .hero-image i { font-size: 3rem; }
+
+  /* SECTION TITLES */
+  .section-title { font-size: 1.2rem; margin: 28px 0 18px; }
+
+  /* CATEGORIES */
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .category-card { padding: 16px 8px; }
+  .category-card i { font-size: 1.5rem; }
+  .category-card h3 { font-size: 0.85rem; }
+
+  /* FILTER BAR */
+  .filter-bar {
+    gap: 6px;
+    justify-content: flex-start;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    padding-bottom: 6px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .filter-bar::-webkit-scrollbar { height: 4px; }
+  .filter-bar::-webkit-scrollbar-thumb { background: var(--primary); border-radius: 2px; }
+  .filter-btn {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+    flex-shrink: 0;
+  }
+
+  /* PRODUCTS */
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .product-img { height: 120px; }
+  .product-info { padding: 10px; }
+  .product-name { font-size: 0.8rem; min-height: 36px; }
+  .product-rating { font-size: 0.7rem; }
+  .product-price { font-size: 0.95rem; }
+  .product-actions .btn { font-size: 0.7rem; padding: 6px 8px; }
+
+  /* PRODUCT DETAIL */
+  .product-detail { padding: 16px; gap: 16px; }
+  .detail-info h1 { font-size: 1.2rem; }
+  .detail-price   { font-size: 1.3rem; }
+  .detail-desc    { font-size: 0.85rem; }
+  .back-link { font-size: 0.85rem; }
+
+  /* CART */
+  .cart-items { padding: 12px; }
+  .cart-item {
+    grid-template-columns: 50px 1fr auto;
+    gap: 8px;
+    padding: 12px 0;
+  }
+  .cart-item img { width: 50px; height: 50px; border-radius: 6px; }
+  .cart-item-info h3 { font-size: 0.85rem; }
+  .qty-controls button { width: 26px; height: 26px; font-size: 0.95rem; }
+  .qty-controls span { font-size: 0.85rem; }
+  .item-total { font-size: 0.85rem; }
+
+  /* BUTTONS */
+  .btn { padding: 10px 18px; font-size: 0.9rem; }
+  .btn-sm { padding: 6px 10px; font-size: 0.75rem; }
+
+  /* FOOTER */
+  .footer { padding: 20px 0; }
+  .footer p { font-size: 0.8rem; }
+  .social-links a { font-size: 1.1rem; }
+}
+
+/* ============================================
+   7) TINY PHONE (320px – 359px)  e.g. iPhone SE
+   ============================================ */
+@media (max-width: 359px) {
+  .container { padding: 0 10px; }
+
+  .logo { font-size: 1rem; }
+
+  /* HERO */
+  .hero-text h1 { font-size: 1.2rem; }
+  .hero-text p  { font-size: 0.8rem; }
+  .hero-image i { display: none; }        /* hide decorative icon */
+
+  .section-title { font-size: 1.1rem; }
+
+  /* CATEGORIES */
+  .category-grid { grid-template-columns: repeat(2, 1fr); }
+  .category-card { padding: 12px 6px; }
+  .category-card h3 { font-size: 0.75rem; }
+
+  /* PRODUCTS — still 2 cols, but tighter */
+  .product-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .product-img { height: 100px; }
+  .product-info { padding: 8px; }
+  .product-name { font-size: 0.72rem; }
+  .product-price { font-size: 0.85rem; }
+  .product-actions .btn { font-size: 0.65rem; padding: 5px 6px; }
+
+  /* CART */
+  .cart-item {
+    grid-template-columns: 44px 1fr auto;
+    gap: 6px;
+  }
+  .cart-item img { width: 44px; height: 44px; }
+  .cart-item-info h3 { font-size: 0.78rem; }
+  .item-total { font-size: 0.78rem; }
+
+  /* SUMMARY */
+  .summary-card { padding: 14px; }
+  .summary-card h3 { font-size: 1rem; }
+  .summary-row { font-size: 0.82rem; }
+}
+
+/* ============================================
+   8) LANDSCAPE MODE ON PHONES
+   ============================================ */
+@media (max-height: 500px) and (orientation: landscape) {
+  /* HERO — compress vertically */
+  .hero { padding: 24px 0; }
+  .hero-image { display: none; }
+  .hero-text h1 { font-size: 1.4rem; }
+
+  /* SECTIONS */
+  .section-title { margin: 20px 0 14px; }
+
+  /* CATEGORIES */
+  .category-grid { grid-template-columns: repeat(4, 1fr); }
+
+  /* PRODUCTS */
+  .product-grid { grid-template-columns: repeat(3, 1fr); }
+  .product-img { height: 110px; }
+
+  /* NAVBAR sticky takes less room */
+  .nav-container { padding: 8px 14px; }
+
+  /* TOAST */
+  .toast { bottom: 10px; padding: 10px 16px; }
+}
+
+/* ============================================
+   9) iPAD / LARGE TABLET PORTRAIT — 768px width
+   (Overrides only where needed)
+   ============================================ */
+@media (min-width: 768px) and (max-width: 1024px) and (orientation: portrait) {
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+
+  .category-grid { grid-template-columns: repeat(4, 1fr); }
+
+  .hero-text h1 { font-size: 2.2rem; }
+  .hero-image i { font-size: 9rem; }
+
+  .product-detail { grid-template-columns: 1fr 1fr; }
+
+  .cart-summary .summary-card { width: 100%; max-width: 420px; }
+  .cart-summary { justify-content: center; }
+}
+
+/* ============================================
+   10) TOUCH DEVICES — remove hover lift, use tap
+   ============================================ */
+@media (hover: none) and (pointer: coarse) {
+  .product-card:hover,
+  .category-card:hover,
+  .btn-primary:hover {
+    transform: none;
+    box-shadow: var(--shadow);
+  }
+
+  /* Larger tap targets */
+  .icon-btn { padding: 10px; }
+  .filter-btn { padding: 10px 16px; }
+  .qty-controls button { width: 34px; height: 34px; }
+}
+
+/* ============================================
+   11) ACCESSIBILITY — Reduce Motion
+   ============================================ */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ============================================
+   12) DARK MODE (optional — browser preference)
+   ============================================ */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --dark: #f3f4f6;
+    --gray: #9ca3af;
+    --light: #374151;
+    --white: #1f2937;
+  }
+
+  body { background: #111827; }
+  .navbar, .product-card, .category-card, .summary-card, .cart-items {
+    background: var(--white);
+    color: var(--dark);
+  }
+  .search-input { background: #374151; color: white; border-color: #4b5563; }
+  .filter-btn { background: #374151; color: #d1d5db; border-color: #4b5563; }
+  .filter-btn.active { background: var(--primary); color: white; }
+  .qty-controls { background: #4b5563; }
+  .qty-controls button { background: #6b7280; color: white; }
+  .footer { background: #0f172a; }
+}
+
+/* ============================================
+   13) PRINT STYLES — for resume/invoice printing
+   ============================================ */
+@media print {
+  .navbar, .footer, .toast, .filter-bar, .hero, .search-section,
+  .btn, .icon-btn, .remove-btn, .qty-controls {
+    display: none !important;
+  }
+
+  body {
+    background: white;
+    color: black;
+    font-size: 12pt;
+  }
+
+  .container { max-width: 100%; padding: 0; }
+  .product-grid { grid-template-columns: repeat(2, 1fr); }
+  .cart-item { page-break-inside: avoid; }
+  .summary-card { border: 1px solid #ccc; box-shadow: none; }
+  a { color: black; text-decoration: none; }
+}
+
+/* ============================================
+   14) HIGH-DPI / RETINA DISPLAYS
+   ============================================ */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .product-img,
+  .cart-item img,
+  .detail-img {
+    image-rendering: -webkit-optimize-contrast;
+  }
+}
+
+/* ============================================
+   15) WIDE ASPECT RATIO (ultrawide monitors)
+   ============================================ */
+@media (min-aspect-ratio: 21/9) {
+  .container { max-width: 1600px; }
+  .hero-text h1 { font-size: 3.2rem; }
+}
